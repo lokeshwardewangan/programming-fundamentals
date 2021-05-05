@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <style>
+        .rectangle {
+            width: 200px;
+            height: 100px;
+            border: 10px solid transparent;
+            border-top-color: red;
+            border-right-color: goldenrod;
+            border-bottom-color: purple;
+            border-left-color: hotpink;
+            
+            animation : changeC 4s infinite;
+        }
+        
+        @keyframes changeC {
+            0%{
+                transition: border-top-color 4s ease-in-out;
+            }
+            25%{
+                transition: border-right-color 4s ease-in-out;
+                
+            }
+            50%{
+                
+                transition: border-bottom-color 4s ease-in-out;
+            }
+            75%{
+                
+                transition: border-left-color 4s ease-in-out;
+            }
+            100%{
+                
+                transition: border-top-color 4s ease-in-out;
+            }
+        }
+
+        .rectangle:hover {
+            border-top-color: white;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="rectangle">
+        </div>
+
+</body>
+
+</html>

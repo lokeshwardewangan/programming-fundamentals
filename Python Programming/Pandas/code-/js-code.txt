@@ -1,0 +1,114 @@
+
+const subjectIds = [
+    "B022412(022)",
+    "B022413(022)",
+    "B022414(022)",
+    "B022415(022)",
+    "B022411(014)",
+]
+const subjectWithId = {
+    "B022412(022)": "CSA",
+    "B022413(022)": "DBMS",
+    "B022414(022)": "JAVA",
+    "B022415(022)": "DAA",
+    "B022411(014)": "DM",
+}
+
+const fetchResult = async () => {
+    // counter how many pass fail grace
+    let passedStudent = 0;
+    let failedStudent = 0;
+    let gracedStudent = 0;
+
+    const studentResultObject = [];
+
+    for (let type = 1; type <= 3; type++) {
+        // type 1:cse, 2:lateralcse ,3:aiml
+        let startRollNumber, endRollNumber;
+        switch (type) {
+            case 1:
+                startRollNumber = 302902221001;
+                endRollNumber = 302902221040;
+                break;
+            case 2:
+                startRollNumber = 302902222301;
+                endRollNumber = 302902222370;
+                break;
+        }
+
+
+        for (let newRollNumber = startRollNumber; newRollNumber <= endRollNumber; newRollNumber++) {
+            // const response = await fetch(`https://csvtu.digivarsity.online/WebApp/Result/SemesterResult.aspx?S=4%20semester&E=Apr-May%202023&R=${newRollNumber}&T=Regular`);
+            const response = await fetch(`https://csvtu.digivarsity.online/WebApp/Result/SemesterResult.aspx?S=4%20semester&E=Apr-May%202023&R=${newRollNumber}&T=Regular`);
+
+            const htmlContent = await response.text();
+
+            const studentArray = [];
+
+            // Further processing of the HTML content
+            const parser = new DOMParser();
+            const doc = parser.parseFromString(htmlContent, 'text/html');
+
+            try {
+
+
+                const studentName = doc.getElementById('NOC').innerHTML;
+                const studentRollNumber = doc.getElementById('roll_no').innerHTML;
+                const studentCPI = doc.getElementById('cpivalue').innerHTML;
+                const studentTotalNumber = doc.getElementById('obtmarks').innerHTML;
+                const studentResult = doc.getElementById('Result').innerHTML;
+
+
+
+
+                const tbody = doc.querySelector('.table-striped tbody');
+
+                const allSubjectNameMark = [
+                    { subjectName: "JAVA" },
+                    { subjectName: "DBMS" },
+                    { subjectName: "DAA" },
+                    { subjectName: "CSA" },
+                    { subjectName: "DM" }
+                ];
+
+                if (tbody) {
+                    for (let i = 2; i < tbody.rows.length; i++) { // for subject
+                        const row = tbody.rows[i];
+                        // Check if row.cells[0] is defined before accessing its textContent
+                        const subjectId = row.cells[1].textContent;
+                        // console.log(subjectId)
+                        const subjectName = subjectWithId[subjectId];
+                        // console.log("row.cells[1]" , row.cells[1])
+                        let subjectMark;
+                        // console.log("HII")
+                        if (subjectIds.includes(subjectId)) {
+                            subjectMark = row.cells[4].textContent;
+
+                            const subjectEntry = allSubjectNameMark.find(entry => entry.subjectName === subjectName);
+                            subjectEntry.mark = subjectMark;
+
+                        }
+                    }
+                }
+                console.log(allSubjectNameMark);
+
+
+                studentArray.push(studentName, studentRollNumber, studentCPI, studentTotalNumber, studentResult, allSubjectNameMark);
+                console.log(studentName, studentRollNumber, studentCPI, studentTotalNumber, studentResult, allSubjectNameMark);
+
+
+
+            } catch (error) {
+                console.log(`Error retrieving data for roll number: ${newRollNumber}`);
+                continue; // Skip to the next iteration
+            }
+
+            // Insert in studentResultObject
+            studentResultObject.push(studentArray);
+        }
+
+    }
+    localStorage.setItem("StudentResultObject", JSON.stringify(studentResultObject));
+}
+
+fetchResult();

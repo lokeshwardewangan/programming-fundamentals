@@ -1,0 +1,2 @@
+ter word : ")
+encrypt(word)

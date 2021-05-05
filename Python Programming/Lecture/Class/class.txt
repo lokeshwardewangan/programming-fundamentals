@@ -1,0 +1,13 @@
+
+Object Oriented Programming with Python
+
+CLASS : Class is blueprint or template for object that contains methods, properties, states variables
+OBJECT : Object is used that all variable methods to solve real world problem
+
+There are many features | Pillers of object oriented programming
+
+1. Abstraction
+2. Encapsulation
+3. Inheritance
+4. Polymorphism 
+

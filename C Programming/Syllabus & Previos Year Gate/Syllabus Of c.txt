@@ -1,0 +1,56 @@
+Syllabus of C 👍 : 
+
+1. Introdunction of C programming
+2. Preprocessors in C , #define
+3. Main function in c
+4. Compilation & Execution process in C
+4. hello world first program
+5. Basic Syntax : semicolon , comment, keywords 
+6. Type's of data type in C , void data type
+7. variable , constant in C
+8. All types Operator in C
+9. All Concepts If else , newsted if else
+10. Switch case , break , continue
+11. Loops: for, while, do while & all have infinite Loop
+12. Loop control break, continue , goto statement
+13. Function in c , 4 type of function
+14. Recursion and iteration important concepts
+15. local & global var , formal arguments
+16. ARRAYS declaration, initialization
+17. one dimention: declaration, scan, print  
+18. two dimention : declaration , scan , print
+19. Passing arrays & return values to function
+20. basic pointer Concepts
+21. increament, decreament of pointer
+22. arrays of pointer
+23. Passing pointer to function
+24. Return pointer from function
+25. concepts of Character & strings
+26. Basic input output in strings 
+27. String functions uses
+28. Struncture declaration , definition
+29. Accessing Struncturef member
+30. // Pointer to Struncture
+31. Union as like Struncture
+
+
+32. Typedef vs #define
+33. concepts of bit field 
+34. File I/O , Opening , closing file
+35. reading Character & strings from other txt file
+36. writing Character & strings from other txt file
+37. binary I/O function
+38. Preprocessors examples
+39. Predefined macros
+40. Preprocessors Operator
+    #, ##, define(), (\)
+41. Header files , include operation
+42. Type casting var
+43. Error handling in C
+44. variable arguments
+45. Basic Dynamic memory allocations
+46. malloc() , calloc(), realloc(), free()
+47. command line arguments
+
+
+

@@ -1,0 +1,59 @@
+1 
+ From  To TOPIC/MODULE COMPLETED  
+01/09/2023  05/09/2023  HTML Basics :  
+   - Structure: HTML tags, elements, attributes.  
+   - Text: Headings, paragraphs, lists.  
+   - Forms: Input, select, textarea.  
+CSS Basics :  
+   - Selectors: Element, class, ID.  
+   - Box Model: Margin, padding, border.  
+   - Positioning: Relative, absolute, fixed.  
+06/09/2023  10/09/2023  Figma for Design :  
+   - Introduction to Figma.  
+   - Designing layouts, components.  
+Advanced Tailwind CSS :  
+   - Responsive design.  
+   - Customizing configurations.  
+11/09/2023  15/09/2023  Basic JavaScript with ES6 :  
+    - Basic Programming language Concepts.  
+    - DOM Manupulation.  
+    - Advance ES6 Arrow function concepts.  
+Setting up React :  
+   - Create React App.  
+   - Project structure.  
+React Components :  
+   - Functional components.  
+   - Class components.  
+   - JSX and props.  
+16/09/2023  20/09/2023  React State and Lifecycle :  
+   - Handling state.  2 
+    - Lifecycle methods.  
+React Router :  
+   - Navigation in React applications.  
+21/09/2023  25/09/2023  Introduction to Node.js  : 
+   - Setting up Node.js.  
+   - Understanding asynchronous JavaScript.  
+Express.js Basics :  
+   - Creating a simple server.  
+   - Routing and middleware.  
+26/09/2023  30/09/2 023 Introduction to MongoDB :  
+   - Setting up MongoDB.  
+   - CRUD operations.  
+Connecting Backend with Frontend :  
+   - Integrating Express.js with React.  
+   - Fetching and displaying data.  
+Node.js.  
+   - Implement CRUD operations.  
+   - Basic to Advance Rest -full APIs creation.  
+30/09/2023  10/10/2023  Project Building :  
+- Develop a simple full -stack application integrating 
+MongoDB, Express.js, React, and Node.js.  
+ 
+ 
+ 
+ 
+ 
+ 3 
+  
+ 
+ 

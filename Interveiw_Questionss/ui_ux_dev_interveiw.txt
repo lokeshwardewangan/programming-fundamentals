@@ -1,0 +1,60 @@
+what you think about html css js what they are do?
+
+html: 
+1. What are the differences between HTML and HTML5 versions? What new things were introduced?
+2. What are inline and block elements? Provide examples with tags.
+3. What is the basic structure of HTML code? What do we add inside the head and body tags?
+4. What are the meta, link, and heading tags used for?
+5. Name some popular tags that are commonly used in HTML.
+6. What is the use case of <a>, <img>, and <label> tags? What are their attributes?
+7. What are the types of input tags in HTML? Provide names and syntax.
+8. How do we create tables in HTML? What are the tags and structure used?
+
+css: 
+1. How many ways can you select elements to style in CSS?
+2. How many ways can you add CSS to an HTML document?
+3. What is box-sizing? What is the difference between padding and margin?
+4. What is the syntax for border and box-shadow properties in CSS?
+5. What are the differences between Flexbox and Grid? Mention some properties.
+6. What are the position properties in CSS (relative, absolute, static, fixed, sticky)?
+7. How to scale a button on hover and add transition? What is the syntax?
+8. What is the syntax for a media query?
+9. If the screen size is less than 600px, how do you set the .button width to 600px? Provide the raw syntax.
+10. What is a variable in CSS? Is it preferred to use them?
+11. What is the difference between em, rem, %, vh, and vw in CSS?
+12. What is the z-index property and how does it work?
+13. What is a pseudo-element selector (::before, ::after)?
+
+js:
+1. How many ways can you select an HTML element for DOM manipulation (id, query, class, tag)?
+2. When clicking on #button, how can you change the text of a <p> tag using event listeners?
+3. What is a variable, and how do you declare one in JavaScript?
+4. What are the differences between let and const in JavaScript?
+5. What is the basic function syntax and the arrow function syntax in JavaScript?
+6. How many data types exist in JavaScript?
+7. How can you get the current date and time in JavaScript?
+8. What is an array, and what is an object in JavaScript?
+9. What is the purpose of backticks in template literals in JavaScript?
+10. What is a higher-order function? Explain map and filter functions.
+11. one Function call after 2 second what we do? and if i want every after two second call then what ? (setTimeout, setInterval)
+
+tailwind:
+1. Why choose Tailwind CSS over Bootstrap? How many ways can you install Tailwind?
+2. What are the classes for i. font size, ii. colors, iii. background, iv. hover in Tailwind?
+3. How do you use custom properties like i. colors, ii. font size in Tailwind?
+
+react:
+1. What is the significance of React? Can we make a website without React? What special help does React provide (Answer: reusable components)?
+2. Why does React not reload the page? (Answer: Virtual DOM)
+3. What is the basic folder structure of Vite + React? What files are involved (optional, hard)?
+4. What is destructuring in objects and arrays in React?
+5. What is prop drilling in React?
+6. What is Context API, and what is Redux Toolkit in React? (Answer: state management)
+7. How many ways can you install React? (Answer: Vite, CRA)
+8. What are hooks in React? Provide examples like useState, useEffect, useRef, etc.
+9. How do you set up routing in React?
+
+optional:
+1. What is a component library used in React (e.g., ShadCN, MaterialUI)?
+2. Why use Git and GitHub?
+3. How do you perform the following actions in Git: i. add, ii. commit, iii. push, iv. pull code?

@@ -1,0 +1,55 @@
+
+
+// 1. preOrder traversal
+// first visit root then visit left tree and then visit right tree
+// root-> left subtree ->right subtree
+// N L R
+
+
+
+#include <stdio.h>
+#include <stdlib.h>
+
+struct node {
+    int data;
+    struct node *left;
+    struct node *right;
+};
+
+struct node *createNode(int value){
+    struct node *newNode = (struct node*)malloc(sizeof(struct node));
+    newNode->data = value;
+    newNode->left = NULL;
+    newNode->right = NULL;
+
+    return newNode;
+}
+
+void preOrder(struct node *root){
+    if(root!=NULL){
+        printf("%d ",root->data);
+        preOrder(root->left);
+        preOrder(root->right);
+    }
+}
+
+int main(int argc, char const *argv[])
+{
+    
+    struct node *p = createNode(4);    
+    struct node *p1 = createNode(1);    
+    struct node *p2 = createNode(6);    
+    struct node *p3 = createNode(5);    
+    struct node *p4 = createNode(2);    
+
+    
+    // linking
+    p->left = p1;
+    p->right = p2;
+    p1->left = p3;
+    p1->right = p4;
+
+    preOrder(p);
+
+    return 0;
+}

@@ -1,0 +1,3 @@
+This is writing in w mode by file (I/o) 
+This is writing in w mode by file (I/o) 
+This is writing in w mode by file (I/o) 

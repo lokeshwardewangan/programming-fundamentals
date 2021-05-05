@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>DoYouHave</title>
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+      }
+      body {
+        font-family: verdana;
+      }
+      .container {
+        display: block;
+        width: 80%;
+        margin: 50px auto;
+      }
+      h1 {
+        font-size: 25px;
+        border: 2px solid black;
+        border-radius: 5px;
+        color: red;
+        background-color: rgb(202, 225, 169);
+        text-align: center;
+        padding: 6px 10px;
+      }
+      .btn {
+        margin-top: 30px;
+        display: flex;
+        flex-direction: column;
+      }
+      #btn1,
+      #btn2 {
+        font-family: cursive;
+        border: 1px solid grey;
+        margin: 10px;
+        padding: 5px 10px;
+        border-radius: 5px;
+        width: 96%;
+        font-size: 30px;
+        font-weight: bold;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <h1>Do You have Any Girlfriend / Boyfriend</h1>
+      <div class="btn">
+        <button id="btn1" onclick="ClickMe1()">Yes !</button>
+        <button id="btn2" onclick="ClickMe2()">No !</button>
+      </div>
+    </div>
+
+    <script>
+      function ClickMe1() {
+        btn2.style.visibility = "hidden";
+        let inpt1 = confirm("Very Good Beta ! ");
+
+        let inpt2 = prompt("Enter Your Name : ");
+        let inpt3 = prompt("Enter Your GF/ BF Name : ");
+        btn1.textContent = inpt2 + "💘Loves💖" + inpt3;
+      }
+      function ClickMe2() {
+        btn2.style.visibility = "hidden";
+        let inpt1 = confirm("Very good😇 I am also single !");
+        let inpt2 = prompt("Enter Your Name : ");
+        btn1.textContent = "Don't worry💖" + inpt2;
+      }
+    </script>
+  </body>
+</html>
